@@ -8,10 +8,7 @@
 </head>
 <body class="bg-white text-zinc-900">
     <header class="border-b border-zinc-200">
-        <nav aria-label="Main navigation" class="mx-auto flex max-w-3xl gap-6 px-6 py-4">
-            <a href="{{ route('home') }}" class="hover:underline">Home</a>
-            <a href="{{ route('buttons') }}" class="hover:underline">Buttons</a>
-        </nav>
+        @include('partials.nav')
     </header>
 
     <main class="mx-auto max-w-3xl px-6 py-10">
