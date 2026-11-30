@@ -19,4 +19,6 @@
     >
         Disabled
     </button>
+
+    <button type="button" class="btn btn-neutral ml-2">DaisyUI</button>
 @endsection
