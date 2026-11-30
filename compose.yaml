@@ -1,0 +1,15 @@
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: blog
+      MARIADB_USER: blog
+      MARIADB_PASSWORD: blog_local_password
+      MARIADB_ROOT_PASSWORD: blog_local_root_password
+    ports:
+      - "127.0.0.1:33062:3306"
+    volumes:
+      - blog_db_data:/var/lib/mysql
+
+volumes:
+  blog_db_data:
